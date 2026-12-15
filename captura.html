@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRADIFIER - Capturar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="barra-superior">
+    <div class="contenedor-barra">
+      <h1 class="logo">GRADIFIER</h1>
+
+      <nav id="navegacion">
+        <a href="index.html" class="tab-btn">Inicio</a>
+        <button id="btn-tab-calificaciones" type="button" class="tab-btn activo">Calificaciones</button>
+        <button id="btn-tab-instrucciones" type="button" class="tab-btn">Como usar</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sistema-principal" class="contenedor">
+
+    <section id="vista-calificaciones">
+
+      <div class="controles-superiores">
+        <button id="btn-agregar" type="button" class="btn-accion">+ Agregar estudiante</button>
+
+        <div class="grupo-orden">
+          <button id="btn-mayor-menor" type="button" class="btn-secundario">Mayor a menor</button>
+          <button id="btn-menor-mayor" type="button" class="btn-secundario">Menor a mayor</button>
+        </div>
+      </div>
+
+      <div class="distribucion-panel">
+
+        <div class="panel-tabla">
+          <table>
+            <thead>
+              <tr>
+                <th>Nombre y apellido</th>
+                <th>Grupo</th>
+                <th>Calificación 1er parcial</th>
+                <th>Calificación 2do parcial</th>
+                <th>Calificación 3er parcial</th>
+              </tr>
+            </thead>
+
+            <tbody id="cuerpo-tabla"></tbody>
+          </table>
+        </div>
+
+        <aside class="panel-detalle">
+          <h3>Estudiante seleccionado</h3>
+
+          <div id="info-estudiante">
+            <p class="texto-ayuda">Haz clic en un estudiante de la tabla para ver su informacion.</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <section id="vista-instrucciones" class="oculto">
+      <div class="caja-instrucciones">
+        <h2>Instrucciones</h2>
+
+        <p>Bienvenido a GRADIFIER. Explicación para usar la página:</p>
+
+        <p>Cada alumno tiene 3 calificaciones.</p>
+
+        <p>Las calificaciones pueden ir de 0 a 10 y pueden tener un decimal.</p>
+
+        <p>Los puntos totales se sacan sumando las 3 calificaciones.</p>
+
+        <p>El promedio se obtiene dividiendo los puntos totales entre 3.</p>
+
+        <p>El promedio se muestra con un solo decimal y no se redondea. Por ejemplo, 5.99 aparece como 5.9.</p>
+
+        <p>Para aprobar se necesitan mínimo 18 puntos en total y un promedio de 6.</p>
+
+        <p>Si no se cumplen esos requisitos, aparecerá RECUPERACIÓN (osea, va a aparecer R).</p>
+
+        <p>Haz clic en un alumno para ver sus datos en el lado derecho.</p>
+
+        <p>Presiona el botón con el símbolo de + para agregar un alumno nuevo.</p>
+
+        <p>Usa los botones de ordenar para acomodar a los alumnos por promedio, de mayor a menor o de menor a mayor.</p>
+      </div>
+    </section>
+
+  </main>
+
+  
+
+</body>
+</html>
